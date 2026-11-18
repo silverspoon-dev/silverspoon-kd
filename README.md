@@ -8,6 +8,7 @@
   <a href="https://pypi.org/project/silverspoon-kd/"><img src="https://img.shields.io/pypi/pyversions/silverspoon-kd.svg" alt="Python versions"></a>
   <a href="https://github.com/silverspoon-dev/silverspoon-kd/actions/workflows/ci.yml"><img src="https://github.com/silverspoon-dev/silverspoon-kd/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
   <a href="https://kd.silverspoon.dev"><img src="https://img.shields.io/badge/docs-kd.silverspoon.dev-3f51b5.svg" alt="Documentation"></a>
+  <a href="https://arxiv.org/abs/2611.22842"><img src="https://img.shields.io/badge/arXiv-2611.22842-b31b1b.svg" alt="arXiv"></a>
   <a href="https://github.com/silverspoon-dev/silverspoon-kd/blob/main/LICENSE"><img src="https://img.shields.io/badge/License-Apache%202.0-blue.svg" alt="License: Apache 2.0"></a>
 </p>
 
@@ -241,7 +242,21 @@ Contributions are welcome! Please read [CONTRIBUTING.md](https://github.com/silv
 
 ## Citation
 
-If you use SilverSpoon-KD in your research, please cite it (see also [CITATION.cff](https://github.com/silverspoon-dev/silverspoon-kd/blob/main/CITATION.cff)):
+If you use SilverSpoon-KD in your research, please cite the [paper](https://arxiv.org/abs/2611.22842) (see also [CITATION.cff](https://github.com/silverspoon-dev/silverspoon-kd/blob/main/CITATION.cff)):
+
+```bibtex
+@misc{davey2026silverspoonkd,
+  author        = {Davey, Xaver R. and Broman, David},
+  title         = {{SilverSpoon-KD}: A General-Purpose Toolkit for Knowledge Distillation},
+  year          = {2026},
+  eprint        = {2611.22842},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.LG},
+  url           = {https://arxiv.org/abs/2611.22842},
+}
+```
+
+To cite a specific version of the software:
 
 ```bibtex
 @software{silverspoon_kd,

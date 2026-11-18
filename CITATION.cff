@@ -17,3 +17,20 @@ keywords:
   - transformers
   - large language models
   - pytorch
+preferred-citation:
+  type: article
+  title: "SilverSpoon-KD: A General-Purpose Toolkit for Knowledge Distillation"
+  authors:
+    - family-names: Davey
+      given-names: Xaver R.
+      affiliation: KTH Royal Institute of Technology
+    - family-names: Broman
+      given-names: David
+      affiliation: KTH Royal Institute of Technology
+  year: 2026
+  journal: "arXiv preprint arXiv:2611.22842"
+  url: "https://arxiv.org/abs/2611.22842"
+  identifiers:
+    - type: other
+      value: "arXiv:2611.22842"
+      description: arXiv preprint
